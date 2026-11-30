@@ -11,10 +11,10 @@ import org.springframework.data.relational.core.mapping.Table;
 @AllArgsConstructor
 @Table("clients")
 public class Client {
-
     @Id
     private Long id;
     private String firstName;
     private String lastName;
-    private int age;
+    private String email;
+    private boolean isBlocked;
 }

@@ -11,9 +11,8 @@ import org.springframework.data.relational.core.mapping.Table;
 @AllArgsConstructor
 @Table("administrators")
 public class Administrator {
-
     @Id
     private Long id;
-    private String name;
+    private String fullName;
     private String email;
 }
